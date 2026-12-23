@@ -318,3 +318,5 @@ require (
 	modernc.org/token v1.0.1 // indirect
 	rsc.io/binaryregexp v0.2.0 // indirect
 )
+
+replace golang.org/x/crypto v0.47.0 => patch.socket.dev/gopatch/913830a7-fa14-4a05-a461-7e1633871b7e v0.47.0-socketpatch.1
